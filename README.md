@@ -6,7 +6,7 @@
 
 **Status:** Research preparation — implementation and empirical experiments pending.
 
-## 1. Research Motivation
+### Research Motivation
 
 As advanced AI agents increasingly participate in AI research, safety evaluations and oversight, the integrity of the evidence used to make AI safety decisions becomes increasingly important.
 
