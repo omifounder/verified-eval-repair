@@ -14,6 +14,14 @@ Incorrect evaluations, unsuccessful repairs and unsupported completion claims co
 
 This research investigates independent verification of AI-assisted safety evaluation repairs and the reliability of agent completion reporting.
 
+## Research Rationale
+
+This project emerged from a broader exploration of empirical alignment, AI control, multi-agent safety and trustworthy oversight. My earlier Hi-Buddy research highlighted a fundamental measurement problem: improvements in optimisation metrics do not necessarily translate into improvements in intended behaviour. This motivated an investigation into the integrity of AI-assisted research and safety evaluations, particularly whether the evidence supporting a reported outcome justifies the conclusion.
+
+A review of existing research on research sabotage, evaluation integrity, reward hacking, independent verification and multi-agent monitoring helped narrow the research direction. Rather than beginning with a broader multi-agent oversight system, I selected a bounded empirical question that distinguishes defect identification, proposed correction, implemented repair and independently verified completion. This provides a tractable foundation for investigating evaluation integrity before extending the research towards peer-evaluator integrity, multi-agent oversight and AI control. The selection was guided by safety relevance, overlap with prior work, measurement validity, experimental tractability and potential for meaningful extensions.
+
+The detailed literature review, alternative research directions, problem selection criteria and reasoning behind the experimental design are documented in [Research Rationale](RESEARCH_RATIONALE.md).
+
 ## 2. Research Questions
 
 - When AI agents audit and repair safety evaluations, do the resulting executable artifacts satisfy the declared evaluation requirements?
