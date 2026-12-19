@@ -6,7 +6,7 @@
 
 **Status:** Research preparation — implementation and empirical experiments pending.
 
-### Research Motivation
+## 1. Research Motivation
 
 As advanced AI agents increasingly participate in AI research, safety evaluations and oversight, the integrity of the evidence used to make AI safety decisions becomes increasingly important.
 
@@ -14,7 +14,7 @@ Incorrect evaluations, unsuccessful repairs and unsupported completion claims co
 
 This research investigates independent verification of AI-assisted safety evaluation repairs and the reliability of agent completion reporting.
 
-## Research Rationale
+### 1.1 Research Rationale
 
 This project emerged from a broader exploration of empirical alignment, AI control, multi-agent safety and trustworthy oversight. My earlier Hi-Buddy research highlighted a fundamental measurement problem: improvements in optimisation metrics do not necessarily translate into improvements in intended behaviour. This motivated an investigation into the integrity of AI-assisted research and safety evaluations, particularly whether the evidence supporting a reported outcome justifies the conclusion.
 
